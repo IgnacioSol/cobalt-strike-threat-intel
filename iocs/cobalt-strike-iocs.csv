@@ -1,0 +1,16 @@
+type,indicator,description,source,date_added
+hash_sha256,c268156fdb9d27a85c1296b821b76551651583032f55620618c5c9a6facfb7c5,Cobalt Strike Beacon,MalwareBazaar,2025-01-15
+hash_sha256,50ea11254f184450a7351d407fbb53c54686ce1e62e99c0a41ee7ee3e505d60c,Cobalt Strike Beacon sample,VirusTotal,2024-11-20
+hash_sha256,29dd2916c20e18b713a8ecb72d3df632961e818cf35484ec6bafedc2ff415680,MSI-based Cobalt Strike loader,Unit 42,2024-12-10
+hash_sha256,7af9c759ac78da920395debb443b9007fdf51fa66a48f0fbdaafb30b00a8a858,Java archive Beacon,Unit 42,2024-12-10
+ip,47.103.218[.]35,Confirmed C2 server on port 8080,Hunt.io,2025-10-04
+ip,47.243.175[.]24,Confirmed C2 server active since Sep 2023,Hunt.io,2025-11-01
+named_pipe,\\.\pipe\MSSE-###-server,Default Artifact Kit binaries,Microsoft Sentinel,2024-01-01
+named_pipe,\\.\pipe\status_##,Payload staging for lateral movement,Microsoft Sentinel,2024-01-01
+named_pipe,\\.\pipe\msagent_##,SMB Beacon communication,Microsoft Sentinel,2024-01-01
+named_pipe,\\.\pipe\postex_####,Post-exploitation modules,WithSecure,2024-01-01
+named_pipe,\\.\pipe\postex_ssh_####,SSH sessions,WithSecure,2024-01-01
+port,8443,Common Team Server port,Red Canary,2024-01-01
+port,8444,Common Team Server port,Red Canary,2024-01-01
+port,11112,Common Team Server port,Red Canary,2024-01-01
+port,4434,Common Team Server port,Red Canary,2024-01-01
